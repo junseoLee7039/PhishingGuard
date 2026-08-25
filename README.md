@@ -49,4 +49,4 @@ uvicorn main:app --host 127.0.0.1 --port 8000 --reload
 별도의 웹 서버 설치 없이 브라우저에서 index.html 파일을 열어 즉시 AI 감정 시스템을 사용할 수 있습니다[cite: 6].
 
 ### Lisense
-이 프로젝트의 소스 코드는 MIT License에 따라 공개되며, 누구나 자유롭게 활용 및 수정할 수
+이 프로젝트의 소스 코드는 MIT License에 따라 공개되며, 누구나 자유롭게 활용 및 수정할 수 있습니다.
