@@ -1,0 +1,12 @@
+# Python 임시 캐시
+__pycache__/
+*.py[cod]
+
+# 학습 체크포인트 및 모델 가중치 (대용량)
+results/
+saved_model/
+*.safetensors
+*.bin
+*.pth
+
+
