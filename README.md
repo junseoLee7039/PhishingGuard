@@ -1,4 +1,4 @@
-# PhishingGuard (피싱가드)
+# PhishingGuard
 
 **PhishingGuard**는 KcBERT 기반의 보이스피싱 및 스미싱 정밀 감정 AI 시스템입니다. 
 사용자가 입력한 문자 메시지(SMS)나 음성 인식(STT) 텍스트를 실시간으로 분석하여 피싱 여부와 위험도 점수를 시각적으로 제공합니다.
@@ -33,7 +33,7 @@ pip install torch transformers fastapi uvicorn pandas datasets kiwipiepy
 
 Hugging Face의 공개 데이터셋과 자체 구축한 일상/택배 정상 데이터, 사용자 제보 데이터를 병합하여 모델을 학습합니다.
 
-Bash
+```bash
 python train.py
 
 훈련이 완료되면 모델 가중치와 토크나이저 파일이 ./saved_model 디렉토리에 저장됩니다.
@@ -41,6 +41,7 @@ python train.py
 ### 3. API 백엔드 서버 구동
 FastAPI 기반의 실시간 추론 서버를 실행합니다.
 
+```bash
 uvicorn main:app --host 127.0.0.1 --port 8000 --reload
 
 서버는 기본적으로 http://127.0.0.1:8000에서 동작하며, /api/v1/detect 엔드포인트를 통해 텍스트 감정을 수행합니다[cite: 6, 7].
